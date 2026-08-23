@@ -1,0 +1,15 @@
+{
+  "name": "todo-list-api",
+  "version": "1.0.0",
+  "description": "API CRUD de Lista de Tarefas",
+  "main": "server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "better-sqlite3": "^11.3.0"
+  }
+}
